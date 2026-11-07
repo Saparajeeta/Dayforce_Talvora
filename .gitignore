@@ -1,0 +1,39 @@
+# Dependencies and generated assets
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+
+# Test / formatter / Python caches
+test-results/
+playwright-report/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.py[cod]
+
+# Environments and credentials — only the harmless template is tracked
+.env
+.env.*
+!.env.example
+.venv/
+.venv*/
+venv/
+*.pem
+*.key
+
+# Local data and logs
+runtime/
+*.sqlite
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-*
+*.log
+
+# OS/editor-local files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

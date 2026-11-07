@@ -1,0 +1,6 @@
+SYNTHETIC RESUME — Jordan Lee
+Professional experience: 1 year
+Skills: Python, SQL.
+Built a Python reporting tool for a fictional student club.
+Wrote SQL queries for event attendance reports.
+Collaborated with club volunteers on testing.

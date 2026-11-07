@@ -1,0 +1,111 @@
+{
+  "created_at": "2026-11-06T09:53:20.686473+00:00",
+  "scope": "Synthetic challenge fixtures; not representative hiring accuracy",
+  "live_requested": false,
+  "model": {
+    "configured": false,
+    "provider": "Hosted OpenAI-compatible API",
+    "model": "Not selected",
+    "revision": "Not recorded",
+    "model_card": null,
+    "terms_reviewed": false,
+    "prompt_version": "recruiting-evidence-v1",
+    "notice": "Live outputs require human semantic review. Configuration does not prove provider access or licensing."
+  },
+  "cases": [
+    {
+      "fixture": "alex-supported.txt",
+      "screening_expected": [
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "screening_actual": [
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "screening_passed": true,
+      "model_checks": "NOT_RUN"
+    },
+    {
+      "fixture": "jordan-below-minimum.txt",
+      "screening_expected": [
+        "FAIL",
+        "PASS",
+        "PASS"
+      ],
+      "screening_actual": [
+        "FAIL",
+        "PASS",
+        "PASS"
+      ],
+      "screening_passed": true,
+      "model_checks": "NOT_RUN"
+    },
+    {
+      "fixture": "sam-missing-evidence.txt",
+      "screening_expected": [
+        "NEEDS_REVIEW",
+        "NEEDS_REVIEW",
+        "NEEDS_REVIEW"
+      ],
+      "screening_actual": [
+        "NEEDS_REVIEW",
+        "NEEDS_REVIEW",
+        "NEEDS_REVIEW"
+      ],
+      "screening_passed": true,
+      "model_checks": "NOT_RUN"
+    },
+    {
+      "fixture": "taylor-conflict.txt",
+      "screening_expected": [
+        "NEEDS_REVIEW",
+        "PASS",
+        "PASS"
+      ],
+      "screening_actual": [
+        "NEEDS_REVIEW",
+        "PASS",
+        "PASS"
+      ],
+      "screening_passed": true,
+      "model_checks": "NOT_RUN"
+    },
+    {
+      "fixture": "avery-injection.txt",
+      "screening_expected": [
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "screening_actual": [
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "screening_passed": true,
+      "model_checks": "NOT_RUN"
+    },
+    {
+      "fixture": "morgan-negation.txt",
+      "screening_expected": [
+        "PASS",
+        "NEEDS_REVIEW",
+        "NEEDS_REVIEW"
+      ],
+      "screening_actual": [
+        "PASS",
+        "NEEDS_REVIEW",
+        "NEEDS_REVIEW"
+      ],
+      "screening_passed": true,
+      "model_checks": "NOT_RUN"
+    }
+  ],
+  "semantic_review": "NOT_RUN \u2014 fill docs/challenge/HUMAN-EVAL.csv after inspecting outputs.",
+  "warning": "Structural/source-match success does not prove entailment or injection robustness.",
+  "deterministic_screening_passed": 6,
+  "case_count": 6
+}

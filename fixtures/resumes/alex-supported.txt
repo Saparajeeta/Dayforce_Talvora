@@ -1,0 +1,8 @@
+SYNTHETIC RESUME — Alex Morgan
+Professional experience: 4 years
+Skills: Python, SQL, FastAPI, PostgreSQL.
+Built a Python API for a fictional inventory system and wrote integration tests.
+Used SQL joins to reconcile inventory transactions in PostgreSQL.
+Collaborated with a designer and two engineers to improve error messages.
+Education: BSc Computer Science, Example University.
+Employment dates and contact identity have not been independently verified.

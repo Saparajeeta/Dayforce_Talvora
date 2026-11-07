@@ -1,0 +1,35 @@
+{
+  "name": "talvora-prototype",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "format": "prettier --write src tests *.ts *.json README.md docs",
+    "format:check": "prettier --check src tests *.ts *.json README.md docs",
+    "check": "npm run typecheck && npm test && npm run format:check && npm run build",
+    "api:types": "openapi-typescript contracts/openapi.json -o src/api/generated/schema.ts && prettier --write src/api/generated/schema.ts",
+    "test:backend": "python -m pytest -q",
+    "lint:backend": "python -m ruff check backend scripts/export_openapi.py && python -m ruff format --check backend scripts/export_openapi.py",
+    "eval:offline": "python backend/evaluate.py"
+  },
+  "dependencies": {
+    "lucide-react": "^0.552.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "openapi-typescript": "^7.13.0",
+    "prettier": "^3.9.10",
+    "typescript": "^5.9.3",
+    "vite": "^6.4.1",
+    "vitest": "^4.1.12"
+  }
+}

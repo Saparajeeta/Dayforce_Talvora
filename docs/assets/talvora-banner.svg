@@ -1,0 +1,88 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="1280"
+  height="360"
+  viewBox="0 0 1280 360"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Talvora — evidence before assertion, authority before action</title>
+  <desc id="desc">
+    Recruiting operations with grounded AI, deterministic controls and human oversight.
+  </desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop stop-color="#112e25" />
+      <stop offset="1" stop-color="#285a43" />
+    </linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#a5c6a5" opacity=".1" />
+    </pattern>
+  </defs>
+  <rect width="1280" height="360" rx="18" fill="url(#bg)" />
+  <rect width="1280" height="360" rx="18" fill="url(#dots)" />
+  <circle cx="1130" cy="15" r="270" fill="none" stroke="#b0c79d" stroke-opacity=".1" />
+  <circle cx="1130" cy="15" r="218" fill="none" stroke="#b0c79d" stroke-opacity=".1" />
+  <circle cx="1130" cy="15" r="160" fill="none" stroke="#b0c79d" stroke-opacity=".1" />
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="54" y="56" fill="#b9c8a6" font-size="12" letter-spacing="3">
+      INTELLIGENT TALENT OPERATIONS
+    </text>
+    <text x="49" y="146" fill="#f4f7ed" font-size="79" font-weight="700" letter-spacing="-4">
+      talvora
+      <tspan fill="#b5cb9c">.</tspan>
+    </text>
+    <text x="54" y="195" fill="#e4ead8" font-size="27">
+      Recruiting, with evidence. Not autopilot.
+    </text>
+    <text x="55" y="233" fill="#a8bea4" font-size="16">
+      Grounded AI · Deterministic checks · Human-approved next steps
+    </text>
+    <rect
+      x="54"
+      y="279"
+      width="196"
+      height="33"
+      rx="16"
+      fill="#ffffff"
+      fill-opacity=".06"
+      stroke="#a7c195"
+      stroke-opacity=".25"
+    />
+    <text x="71" y="301" fill="#cad7ba" font-size="11" letter-spacing="1.2">
+      USE CASE 04 / RECRUITING
+    </text>
+    <rect
+      x="265"
+      y="279"
+      width="170"
+      height="33"
+      rx="16"
+      fill="#ffffff"
+      fill-opacity=".06"
+      stroke="#a7c195"
+      stroke-opacity=".25"
+    />
+    <text x="284" y="301" fill="#cad7ba" font-size="11" letter-spacing="1.2">
+      SYNTHETIC PROTOTYPE
+    </text>
+    <g transform="translate(840 98)">
+      <rect
+        width="330"
+        height="169"
+        rx="13"
+        fill="#f2f5e9"
+        fill-opacity=".06"
+        stroke="#b3c99e"
+        stroke-opacity=".25"
+      />
+      <text x="22" y="35" fill="#c4d5b0" font-size="11" letter-spacing="2">THE TRUST BOUNDARY</text>
+      <circle cx="25" cy="65" r="4" fill="#c8b681" />
+      <text x="42" y="71" fill="#e0e8d6" font-size="16">Evidence before assertion</text>
+      <circle cx="25" cy="103" r="4" fill="#a9c597" />
+      <text x="42" y="109" fill="#e0e8d6" font-size="16">Authority before action</text>
+      <circle cx="25" cy="141" r="4" fill="#96b7a0" />
+      <text x="42" y="147" fill="#e0e8d6" font-size="16">Visible failure, not fake success</text>
+    </g>
+  </g>
+</svg>
