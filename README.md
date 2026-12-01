@@ -55,9 +55,7 @@ Screenshots use synthetic data. The unconfigured-model state is intentional; scr
 
 | Deliverable                          | Location / status                                                                               |
 | ------------------------------------ | ----------------------------------------------------------------------------------------------- |
-| Repository                           | [Saparajeeta/Dayforce_Talvora](https://github.com/Saparajeeta/Dayforce_Talvora)                 |
-| Exactly five editable slides         | [Download presentation](submission/Talvora_Challenge_5_Slides.pptx)                             |
-| Ten-minute demo                      | [Timed recording script](docs/challenge/DEMO-SCRIPT.md); recording link still needs to be added |
+| Repository                           | [Saparajeeta/Dayforce_Talvora](https://github.com/Saparajeeta/Dayforce_Talvora)                 ||
 | Manual setup and submission work     | [Checklist](docs/challenge/MANUAL-CHECKLIST.md)                                                 |
 | Requirements and judging alignment   | [Brief alignment](docs/challenge/BRIEF-ALIGNMENT.md)                                            |
 | Current limitations and verification | [Build status](docs/challenge/BUILD-STATUS.md)                                                  |
